@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "47abcd8606927e4761486726",
+  "owner": "vueukyavdu",
+  "repo": "page-539d618b77143219dab37e90",
+  "title": "KNcloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "539d618b77143219dab37e90",
+      "a": "KNcloud",
+      "b": "稳定全球clash加速器",
+      "entity": "KNcloud",
+      "brand": "KNcloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "10523f738d82ce1a032b1152f01195ac915fe39c7456605e0412e7eef663dac3",
+      "content": {
+        "primary_entity": "KNcloud",
+        "keyword1": "KNcloud",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，查看适配说明与订阅配置文档。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，再下载对应客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始连接",
+          "AI_DESCRIPTION": "，KNcloud 提供多种套餐与节点线路，适合需要稳定访问海外服务的用户。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并配有 IPLC 专线游戏加速；团队版每月 1000GB 流量、支持 20 台设备，适合多人共享。按年付可节省费用，基础版每年 150 元，旗舰版每年 350 元，团队版每年 850 元。选择套餐时可结合月流量、同时在线设备和流媒体解锁需求进行对比。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路类型三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合个人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，配备 IPLC 专线与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "流量额度",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路类型",
+          "AI_GUIDE_INTRO": "按需求选择套餐并完成客户端订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "KNcloud 提供按流量和设备数量划分的订阅套餐，覆盖基础浏览、流媒体解锁与游戏加速场景。用户可根据月流量、同时在线设备数和线路类型选择基础版、旗舰版或团队版，按年付更划算。",
+          "AI_HERO_SUBTITLE": "多套餐可选，按需订阅",
+          "AI_HIGHLIGHT_1": "基础版月付 15 元，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备共享",
+          "AI_PLANS_INTRO": "基础版适合个人轻度使用，旗舰版适合流媒体与游戏，团队版适合多人共享。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量、设备数量和线路需求选择基础版、旗舰版或团队版，按年付可节省费用。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与同时在线数量符合套餐说明。",
+          "AI_STEP_TEXT_3": "下载对应客户端，依照客户端文档导入订阅地址并完成配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "KNcloud 订阅套餐",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台，旗舰版 5 台，团队版 20 台。家庭共享、多设备切换或小团队协作按需要选择，超出后需升级版本或减少同时在线设备。",
+          "AI_FAQ_ANSWER_2": "客户端通过订阅链接同步节点。在套餐页面复制订阅地址，粘贴到对应客户端的订阅导入框，更新后即可看到线路列表。",
+          "AI_FAQ_ANSWER_3": "月付适合短期尝试，年付价格更低。基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线与游戏加速优化，团队版提供 VIP 高带宽节点和定制路由。普通浏览选基础版即可，流量与带宽需求高再升级。",
+          "AI_FAQ_ANSWER_5": "在套餐对比区选择版本，完成支付后邮箱收到订阅信息。遇到导入问题可提交工单，旗舰版和团队版享有优先响应。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_2": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "流媒体和游戏加速需要哪个版本？",
+          "AI_FAQ_QUESTION_5": "购买后如何开通并联系支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zzetlnb.cn",
+    "host": "zzetlnb.cn"
+  },
+  "file_hashes": {
+    "index.html": "90a631e05123bf47eb1ff9b38d3182589eac43b3516bfe2b6cb76ce07e081e31",
+    "sitemap.xml": "312078210f03dc051eacf8f7e330d12906ae50fa4256ef65d10570088700e551",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6d0250e4106ca5fe2eeca42add295b05a5772f2da99345a190bcb884830e8684",
+    "robots.txt": "9d2703517cf5e0edb9aa97f35c35e117514959245fbe315a3ec3db9a78e8a95f",
+    "399978a8f288705709c5de4f308336f0.txt": "3909aeb2e468d08c33e6289f2a896e5c66643ddefb202a4ca295ed738bac6d42"
+  },
+  "revision": "5e3ca805a1e8a1a50770e7f373b6a8cccffd932b07e2c2fa6aff588017283a1b"
+}
